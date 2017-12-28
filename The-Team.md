@@ -21,5 +21,6 @@ Our team consists of young students of the Technical University of Sofia, mentor
 * **Kaloyan Gerginov**: _Arduino™ autonomous guiding system_
 * **Iveta Peychinova**: _Arduino™ autonomous guiding system_
 * **Diliana Zheleva**: _sensor environment detection_
+* **Alexander**: _3D Printing_
 
 We are going to enter with this project in an international competition in Braunschweig, Germany - the famous **Carolo-Cup**.
